@@ -54,3 +54,7 @@ This is the **virtual overlay network** created by your **Container Network Inte
 ### 💡 Key concept:
 Think of `172.16.0.0/16` as **“the roads between data centers”**,
 and `10.244.0.0/16` as **“the internal network running inside those data centers.”**
+
+---
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/024c6752-c216-48c2-96b2-325d5a1df312" />
